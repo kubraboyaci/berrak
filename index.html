@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Örnek Duşakabin</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ölçüye göre duşakabin, montaj ve tamir. Modelini, profil rengini ve camını seç, WhatsApp'tan fiyat iste.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b4a50">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4a50'/%3E%3Cpath d='M8 25V11a4 4 0 0 1 4-4h12v18' fill='none' stroke='%23f7b733' stroke-width='3'/%3E%3Cpath d='M16 7v18' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="yazi/schibsted-latin.woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="atla" href="#sec">Seçime geç</a>
+<p class="serit" id="serit" hidden>Örnek site. Görseller bilgisayarda çizildi, yerlerine işletmenin kendi fotoğrafları gelecek.</p>
+
+<header class="ust">
+  <a class="ad" href="#sec" data-ad>Örnek Duşakabin</a>
+  <nav aria-label="Bölümler"><a href="#modeller">Modeller</a><a href="#tamir">Tamir</a><a href="#surec">Montaj</a><a href="#iletisim">İletişim</a></nav>
+  <a class="ara" href="#iletisim" data-ara>Hemen ara</a>
+</header>
+
+<main>
+<section class="sec" id="sec">
+  <div class="sahne">
+    <img id="resim" src="gorseller/kare-siyah-seffaf.webp" width="1280" height="960" alt="Petrol yeşili çinili banyoda mat siyah profilli, şeffaf camlı kare köşe duşakabin" fetchpriority="high">
+    <img id="resim2" width="1280" height="960" alt="" aria-hidden="true">
+    <video id="film" muted playsinline preload="none" width="1280" height="960" aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <form class="panel" id="form" novalidate>
+    <h1>Duşakabinini seç, fiyatını sor</h1>
+    <p class="giris">Banyona göre ölçü alır, üretir ve takarız. Seçimini yap, gerisini konuşalım.</p>
+    <fieldset class="model"><legend>Model</legend><div id="s-model"></div></fieldset>
+    <div class="iki">
+      <fieldset class="renk"><legend>Profil</legend><div id="s-profil"></div></fieldset>
+      <fieldset class="renk"><legend>Cam</legend><div id="s-cam"></div></fieldset>
+    </div>
+    <fieldset class="olcu"><legend>Yaklaşık ölçü <span>(bilmiyorsan boş bırak)</span></legend>
+      <div>
+        <label for="en"><span id="en-ad">Bir kenar</span><span class="kutu"><input id="en" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="90"><i>cm</i></span></label>
+        <label for="boy" id="boy-et"><span>Diğer kenar</span><span class="kutu"><input id="boy" inputmode="numeric" maxlength="3" autocomplete="off" placeholder="90"><i>cm</i></span></label>
+      </div>
+      <p class="hata" id="hata" role="alert"></p>
+    </fieldset>
+    <button class="ana" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4A8 8 0 1 1 8.300 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.500 10.500h7M8.500 13.500h4.500" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>WhatsApp'tan fiyat iste</button>
+    <p class="ozet" id="ozet" aria-live="polite"></p>
+  </form>
+</section>
+
+<section class="bant" id="modeller">
+  <h2>Hangi model banyona uyar?</h2>
+  <div class="modeller" id="kartlar"></div>
+</section>
+
+<section class="bant koyu">
+  <h2>İyi duşakabin ayrıntıda belli olur</h2>
+  <div class="ayrinti">
+    <figure><img src="gorseller/detay-kulp.webp" width="960" height="960" loading="lazy" alt="Mat siyah kapı kolunun yakın çekimi"><figcaption><h3>Kol ve kapı</h3>Kapı tek elle, zorlamadan kaymalı. Kapanınca iki kenar boydan boya oturmalı.</figcaption></figure>
+    <figure><img src="gorseller/detay-ray.webp" width="960" height="960" loading="lazy" alt="Altın renkli oval üst rayın yakın çekimi"><figcaption><h3>Ray ve teker</h3>En çok burası yıpranır. Tekerin sonradan değişebilen türden olması tamiri kolaylaştırır.</figcaption></figure>
+    <figure><img src="gorseller/detay-tekne.webp" width="960" height="960" loading="lazy" alt="Beyaz duş teknesi ve süzgecin yakın çekimi"><figcaption><h3>Tekne ve silikon</h3>Su camın altından değil, teknenin eğiminden gitmeli. Silikon tek parça ve kesintisiz çekilmeli.</figcaption></figure>
+  </div>
+</section>
+
+<section class="bant sari" id="tamir">
+  <div class="tamir">
+    <div><h2>Duşakabinin bozulduysa hemen değiştirme</h2><p>Birçok sorun küçük bir parçayla çözülür. Seninkini seç, ne olabileceğine bakalım.</p></div>
+    <div class="dert"><div class="dertler" id="dertler" role="group" aria-label="Sorunlar"></div>
+      <div class="cevap" aria-live="polite"><h3 id="d-bas"></h3><p id="d-yazi"></p><button class="ana ters" type="button" id="d-gonder">Bu sorunu yaz</button></div></div>
+  </div>
+</section>
+
+<section class="bant" id="surec">
+  <h2>Ölçüden montaja üç adım</h2>
+  <ol class="surec">
+    <li><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M14 10v56h92" class="k"/><path d="M26 22h68M26 22l7-5M26 22l7 5M94 22l-7-5M94 22l-7 5" class="s"/><path d="M26 32v26M94 32v26" class="i"/></svg><h3>Ölçü</h3><p>Banyona gelip duvarların şakülünü ve teknenin yerini kontrol ederiz. Kesin fiyat bu ölçüyle çıkar.</p></li>
+    <li><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M22 8h34v64H22zM64 8h34v64H64z" class="k"/><path d="M30 26l16-12M30 40l18-14M72 26l16-12M72 40l18-14" class="s"/></svg><h3>Hazırlık</h3><p>Seçtiğin profil ve cam ölçüne göre kesilir. Cam temperlendikten sonra kesilemez, o yüzden ölçü önemlidir.</p></li>
+    <li><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M20 68h80M28 68V10h64v58" class="k"/><path d="M60 10v58" class="k"/><path d="M52 34v14M68 34v14" class="s"/><path d="M36 60h48" class="i"/></svg><h3>Montaj</h3><p>Kabin takılır, kapı ayarlanır, silikon çekilir. Silikon kuruyana kadar duşu kullanmaman gerekir.</p></li>
+  </ol>
+</section>
+
+<section class="bant acik">
+  <div class="sss"><h2>Sık sorulanlar</h2><div>
+    <details open><summary>Cam kırılırsa tehlikeli mi?</summary><p>Duşakabinde temperli cam kullanılır. Kırıldığında büyük keskin parçalar yerine küçük taneler hâlinde dağılır.</p></details>
+    <details><summary>Kireç lekesini nasıl önlerim?</summary><p>Her duştan sonra camı çekçekle silmek en etkili yoldur. Aşındırıcı toz ve sert sünger camı ve profili çizer.</p></details>
+    <details><summary>Eski kabini söküyor musunuz?</summary><p>Eski kabinin durumunu mesajında belirtmen yeterli. Söküm fiyatı ölçüyle birlikte söylenir.</p></details>
+    <details><summary>Duvarım eğri, sorun olur mu?</summary><p>Çoğu profil küçük eğrilikleri ayar payıyla kapatır. Payı aşan yerlerde özel ölçü gerekir, bu da yerinde bakınca anlaşılır.</p></details>
+  </div></div>
+</section>
+</main>
+
+<footer class="bant koyu alt" id="iletisim">
+  <div><h2>Ölçü için gün ayarlayalım</h2><p class="buyuk"><a class="ana" href="#sec" data-wa>WhatsApp'tan yaz</a><a class="cizgi" href="#iletisim" data-ara>Hemen ara</a></p></div>
+  <dl><div><dt>Adres</dt><dd data-adres></dd></div><div><dt>Saatler</dt><dd data-saatler></dd></div><div><dt>Hizmet bölgesi</dt><dd data-bolge></dd></div></dl>
+  <p class="son" data-ad>Örnek Duşakabin</p>
+</footer>
+
+<div class="altbar"><a href="#iletisim" data-ara>Ara</a><a href="#sec" data-wa>WhatsApp</a></div>
+
+<dialog id="onizle" aria-labelledby="o-bas"><h2 id="o-bas">Mesaj hazır</h2><p id="o-not"></p><blockquote id="o-metin"></blockquote><div><button type="button" class="ana" id="o-kopya">Mesajı kopyala</button><button type="button" class="cizgi" id="o-kapat">Kapat</button></div></dialog>
+<script src="ayarlar.js"></script><script src="site.js"></script>
+</body>
+</html>
