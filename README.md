@@ -1,6 +1,6 @@
-# Örnek Duşakabin
+# Berrak
 
-Duşakabin işletmeleri için örnek tanıtım sitesi. Ziyaretçi model, profil ve cam seçer, görsel anında değişir, seçimiyle hazırlanan mesajı WhatsApp'tan gönderir.
+Banyo işletmeleri için ürün seçtiren örnek site. Ziyaretçi model, profil ve cam seçer, görsel anında değişir, seçimiyle hazırlanan mesajı WhatsApp'tan gönderir.
 
 ![Bilgisayar görünümü](ekran/bilgisayar.png)
 
